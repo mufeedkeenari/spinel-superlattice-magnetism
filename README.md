@@ -48,3 +48,9 @@ The `output` directory contains the figure, a `results.json` table with every cr
 Federico Motti et al. (2023), *Effect of periodicity on the magnetic anisotropy in spinel oxide superlattices*, Physical Review B **108**, 104426. Figures 3 and 6 give the experimental context. [Article](https://doi.org/10.1103/PhysRevB.108.104426)
 
 Valerio Scagnoli (2023), *Effect of periodicity on the magnetic anisotropy in spinel oxide superlattices*, Zenodo, version 2. The data are licensed under CC BY 4.0. The figure in this repository was newly plotted from those measurements using the processing steps described above. Please retain the data attribution when reusing it. [Dataset](https://doi.org/10.5281/zenodo.8405790) · [License](https://creativecommons.org/licenses/by/4.0/)
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+The SQUID and XMCD measurements and published figure tables in Scagnoli's Zenodo deposit retain their CC BY 4.0 license.
